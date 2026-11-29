@@ -46,3 +46,7 @@ The built files will be in the `dist` directory.
 ## About
 
 PsychoMetric is an educational tool for learning about psychometric test construction. It demonstrates the complete process from construct definition to norming and statistical analysis.
+
+## License
+
+Original source code: [Apache-2.0](LICENSE). External assets, educational materials supplied by others, and API services retain their separate terms. See [NOTICE](NOTICE).
